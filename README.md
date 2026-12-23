@@ -1,58 +1,124 @@
+<div align="center">
+
+# Evans Ebuka
+
+### Software Engineer · Full-Stack Developer
+
+Building secure, production-minded web platforms, from database design to deployment.
+
+[![Email](https://img.shields.io/badge/Email-ebukaevans60%40gmail.com-0A66C2?style=flat-square&logo=gmail&logoColor=white)](mailto:ebukaevans60@gmail.com)
+[![Interllix](https://img.shields.io/badge/Live-Interllix-6C63FF?style=flat-square)](https://interllix.vercel.app/)
+[![Roofus](https://img.shields.io/badge/Live-Roofus-0E9F6E?style=flat-square)](https://roofus-web-tau.vercel.app/)
+
+BSc Computer Science · Federal University Kashere, Nigeria · Graduating June 2027
+Open to full-time, part-time, contract and internship roles, in Nigeria and remote worldwide.
+
+</div>
+
+---
+
+## About
+
+I design and build web products end to end: data modelling, APIs, authentication, front end and deployment. I work alone on two products, so I own every layer, including the parts that break at 2 a.m.
+
+I treat security as a design decision. That means row-level security, least-privilege database roles, audited admin actions and idempotent background jobs from the first migration, not bolted on at the end.
+
+---
+
+## Featured work
+
 <table>
 <tr>
-<td width="40%">
+<td width="50%" valign="top">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-  <img alt="my GitHub profile" src="dark_mode.svg" width="500"/>
-</picture>
+### Interllix
+**Education platform for university students**
+*Founder and solo engineer*
+
+Helps students understand what lecturers expect before grades are released.
+
+- Recorded lecturer interviews and comments
+- Group-study spaces for sharing materials
+- **Lexi**, an integrated AI study assistant
+- Tiered subscriptions with Flutterwave payments
+- Supabase backend
+
+[**View live →**](https://interllix.vercel.app/)
 
 </td>
-<td width="60%">
+<td width="50%" valign="top">
 
-# Hi, I'm Evans
+### Roofus
+**Verified accommodation platform, Kashere**
+*Designer and engineer · pre-launch*
 
-### Full-Stack Developer · Founder & Solo Engineer at Interllix · Security Analyst in Training
+A rental platform built around trust: listings are reviewed, and advertisers must reconfirm availability every seven days.
 
-<sub>Final-Year Computer Science Student, Federal University Kashere, Nigeria</sub>
+- TypeScript and Node.js API on Render
+- PostgreSQL on Supabase with row-level security
+- Next.js front end for seekers, advertisers and admins
+- Scheduled jobs with `pg_cron`
 
-I design, build, and ship production software end-to-end from database architecture to deployment and I'm currently developing a parallel specialization in offensive and defensive security to build systems that are not just functional, but resilient.
-
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Security_Research-000000?style=for-the-badge&logo=hackthebox&logoColor=green"/>
+[**View live →**](https://roofus-web-tau.vercel.app/)
 
 </td>
 </tr>
 </table>
 
-## 🧭 About Me
+---
 
-<table>
-<tr>
-<td>
+## Inside Roofus
 
-> **Final-year CS student** @ Federal University Kashere, Nigeria 🇳🇬  
-> **Founder & Solo Engineer** @ Interllix — an edtech SaaS platform built for scale  
-> **Security Analyst in Training** — offensive & defensive fundamentals
+### The 7-day availability rule
 
-I take products from **blank schema → live users, real payments, real edge cases.** Production has taught me more than any tutorial: race conditions, access-control bugs, deployment failures — the discipline that separates a demo from something people depend on.
+Stale listings are a major source of rental scams, so Roofus enforces freshness in the database itself.
 
-That same instinct is pulling me into **security** — web exploitation, network pentesting, cloud fundamentals — because I don't just want software that *works*. I want software that **holds up under real scrutiny.**
+```mermaid
+flowchart LR
+    A[Advertiser confirms listing] --> B[Next due date: +7 days]
+    B --> C[Reminders on day 4, 6 and 7]
+    C --> D{Reconfirmed?}
+    D -- Yes --> B
+    D -- No --> E[Listing auto-hidden]
+```
 
-</td>
-</tr>
-</table>
+### Engineering decisions
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Status-Building_Interllix-6C63FF?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Focus-Security_%2B_Full--Stack-FF6B6B?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Based_in-Nigeria-2ECC71?style=flat-square"/>
-</p>
+| Area | What I built |
+| --- | --- |
+| **Access control** | Row-level security on application tables, least-privilege database roles, no superuser or `BYPASSRLS` at runtime |
+| **Authentication** | Phone OTP sign-in, Supabase JWT verification through JWKS |
+| **Admin safety** | MFA-gated permissions and an audit log of admin actions |
+| **Automation** | Three `pg_cron` jobs for reminders, auto-hide and notification delivery, with idempotent processing and capped retries |
+| **Uploads** | EXIF metadata stripped from photos, images converted to WebP |
+| **Delivery** | API on Render, web app on Vercel, 25-page Next.js build |
 
-## GitHub Metrics
+---
 
-![Metrics](./metrics.svg)
+## Tech stack
+
+**Languages** &nbsp; TypeScript · JavaScript · Python · SQL · HTML · CSS
+**Back end** &nbsp; Node.js · Express · REST APIs
+**Front end** &nbsp; Next.js
+**Data** &nbsp; PostgreSQL · Supabase · PostGIS · pg_cron
+**Deployment** &nbsp; Render · Vercel
+**Security** &nbsp; Row-level security · JWT/JWKS · Access control · Audit logging
+**Analysis** &nbsp; pandas · Excel · Power BI
+
+---
+
+## Also
+
+**Fuel price trend analysis (1990–2025).** Analysed 35 years of fuel prices with Python, pandas and Excel to find recurring patterns and periods of sharp increase.
+
+**Currently learning.** Web security fundamentals: HTTP and DNS analysis and testing with Burp Suite, in authorised environments only.
+
+---
+
+<div align="center">
+
+**Let's work together**
+
+[ebukaevans60@gmail.com](mailto:ebukaevans60@gmail.com)
+
+</div>
