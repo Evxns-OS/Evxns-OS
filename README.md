@@ -1,31 +1,64 @@
-<div align="center">
+<table>
+<tr>
+<td width="40%">
 
-# Evans Ebuka
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+  <img alt="my GitHub profile" src="dark_mode.svg" width="500"/>
+</picture>
 
-### Software Engineer · Full-Stack Developer
+</td>
+<td width="60%">
 
-Building secure, production-minded web platforms, from database design to deployment.
+# Hi, I'm Evans
 
-[![Email](https://img.shields.io/badge/Email-ebukaevans60%40gmail.com-0A66C2?style=flat-square&logo=gmail&logoColor=white)](mailto:ebukaevans60@gmail.com)
-[![Interllix](https://img.shields.io/badge/Live-Interllix-6C63FF?style=flat-square)](https://interllix.vercel.app/)
-[![Roofus](https://img.shields.io/badge/Live-Roofus-0E9F6E?style=flat-square)](https://roofus-web-tau.vercel.app/)
+### Full-Stack Developer · Founder & Solo Engineer at Interllix · Security Analyst in Training
 
-BSc Computer Science · Federal University Kashere, Nigeria · Graduating June 2027
-Open to full-time, part-time, contract and internship roles, in Nigeria and remote worldwide.
+<sub>Final-Year Computer Science Student, Federal University Kashere, Nigeria · Graduating June 2027</sub>
 
-</div>
+I design, build, and ship web platforms end to end, from database architecture and APIs to authentication and deployment. I'm also building a parallel specialization in web security, so the systems I ship are not just functional, but resilient.
 
----
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Security_Research-000000?style=for-the-badge&logo=hackthebox&logoColor=green"/>
 
-## About
+</td>
+</tr>
+</table>
 
-I design and build web products end to end: data modelling, APIs, authentication, front end and deployment. I work alone on two products, so I own every layer, including the parts that break at 2 a.m.
+## 🧭 About Me
 
-I treat security as a design decision. That means row-level security, least-privilege database roles, audited admin actions and idempotent background jobs from the first migration, not bolted on at the end.
+<table>
+<tr>
+<td>
 
----
+> **Final-year CS student** @ Federal University Kashere, Nigeria 🇳🇬  
+> **Founder & Solo Engineer** @ [Interllix](https://interllix.vercel.app/) — an edtech platform for university students  
+> **Builder** @ [Roofus](https://roofus-web-tau.vercel.app/) — a verified accommodation platform (pre-launch)  
+> **Security Analyst in Training** — web security fundamentals
 
-## Featured work
+I take products from **blank schema → deployed application.** Building and running real software has taught me more than any tutorial: access control, background jobs, deployment, and the discipline that separates a demo from something people can depend on.
+
+That same instinct is pulling me into **security** — HTTP and DNS analysis, reconnaissance fundamentals and Burp Suite — because I don't just want software that *works*. I want software that **holds up under real scrutiny.**
+
+</td>
+</tr>
+</table>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Status-Building_Roofus-6C63FF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Focus-Security_%2B_Full--Stack-FF6B6B?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Based_in-Nigeria-2ECC71?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Open_to-Full--time_%7C_Remote-0E9F6E?style=flat-square"/>
+</p>
+
+## 🚀 Featured Projects
 
 <table>
 <tr>
@@ -33,7 +66,6 @@ I treat security as a design decision. That means row-level security, least-priv
 
 ### Interllix
 **Education platform for university students**
-*Founder and solo engineer*
 
 Helps students understand what lecturers expect before grades are released.
 
@@ -49,15 +81,14 @@ Helps students understand what lecturers expect before grades are released.
 <td width="50%" valign="top">
 
 ### Roofus
-**Verified accommodation platform, Kashere**
-*Designer and engineer · pre-launch*
+**Verified accommodation platform, Kashere (pre-launch)**
 
-A rental platform built around trust: listings are reviewed, and advertisers must reconfirm availability every seven days.
+Listings are reviewed, and advertisers must reconfirm availability every 7 days or the listing is hidden.
 
-- TypeScript and Node.js API on Render
-- PostgreSQL on Supabase with row-level security
-- Next.js front end for seekers, advertisers and admins
-- Scheduled jobs with `pg_cron`
+- TypeScript and Node.js API, Next.js front end
+- PostgreSQL with row-level security and least-privilege roles
+- Supabase JWT verification, MFA-gated admin tools, audit logging
+- Idempotent `pg_cron` jobs for reminders and auto-hide
 
 [**View live →**](https://roofus-web-tau.vercel.app/)
 
@@ -65,60 +96,20 @@ A rental platform built around trust: listings are reviewed, and advertisers mus
 </tr>
 </table>
 
----
+## 🛠️ Tech Stack
 
-## Inside Roofus
+**Languages** · TypeScript · JavaScript · Python · SQL · HTML · CSS  
+**Back end** · Node.js · Express · REST APIs  
+**Front end** · Next.js  
+**Data** · PostgreSQL · Supabase · PostGIS · pg_cron  
+**Deployment** · Render · Vercel  
+**Security** · Row-level security · JWT/JWKS · Access control · Audit logging · Burp Suite (learning)  
+**Analysis** · pandas · Excel · Power BI
 
-### The 7-day availability rule
-
-Stale listings are a major source of rental scams, so Roofus enforces freshness in the database itself.
-
-```mermaid
-flowchart LR
-    A[Advertiser confirms listing] --> B[Next due date: +7 days]
-    B --> C[Reminders on day 4, 6 and 7]
-    C --> D{Reconfirmed?}
-    D -- Yes --> B
-    D -- No --> E[Listing auto-hidden]
-```
-
-### Engineering decisions
-
-| Area | What I built |
-| --- | --- |
-| **Access control** | Row-level security on application tables, least-privilege database roles, no superuser or `BYPASSRLS` at runtime |
-| **Authentication** | Phone OTP sign-in, Supabase JWT verification through JWKS |
-| **Admin safety** | MFA-gated permissions and an audit log of admin actions |
-| **Automation** | Three `pg_cron` jobs for reminders, auto-hide and notification delivery, with idempotent processing and capped retries |
-| **Uploads** | EXIF metadata stripped from photos, images converted to WebP |
-| **Delivery** | API on Render, web app on Vercel, 25-page Next.js build |
-
----
-
-## Tech stack
-
-**Languages** &nbsp; TypeScript · JavaScript · Python · SQL · HTML · CSS
-**Back end** &nbsp; Node.js · Express · REST APIs
-**Front end** &nbsp; Next.js
-**Data** &nbsp; PostgreSQL · Supabase · PostGIS · pg_cron
-**Deployment** &nbsp; Render · Vercel
-**Security** &nbsp; Row-level security · JWT/JWKS · Access control · Audit logging
-**Analysis** &nbsp; pandas · Excel · Power BI
-
----
-
-## Also
-
-**Fuel price trend analysis (1990–2025).** Analysed 35 years of fuel prices with Python, pandas and Excel to find recurring patterns and periods of sharp increase.
-
-**Currently learning.** Web security fundamentals: HTTP and DNS analysis and testing with Burp Suite, in authorised environments only.
-
----
-
-<div align="center">
-
-**Let's work together**
+## 📬 Contact
 
 [ebukaevans60@gmail.com](mailto:ebukaevans60@gmail.com)
 
-</div>
+## GitHub Metrics
+
+![Metrics](./metrics.svg)
