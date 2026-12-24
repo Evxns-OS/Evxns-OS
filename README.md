@@ -13,7 +13,7 @@
 
 # Hi, I'm Evans
 
-### Full-Stack Developer · Founder & Solo Engineer at Interllix · Security Analyst in Training
+### Full-Stack Developer · Founder & Solo Engineer at Interllix & Roofus · Security-First Engineering
 
 <sub>Final-Year Computer Science Student, Federal University Kashere, Nigeria · Graduating June 2027</sub>
 
@@ -26,6 +26,8 @@ I design, build, and ship web platforms end to end, from database architecture a
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/Security_Research-000000?style=for-the-badge&logo=hackthebox&logoColor=green"/>
 
 </td>
@@ -41,7 +43,7 @@ I design, build, and ship web platforms end to end, from database architecture a
 > **Final-year CS student** @ Federal University Kashere, Nigeria 🇳🇬  
 > **Founder & Solo Engineer** @ [Interllix](https://interllix.vercel.app/) — an edtech platform for university students  
 > **Builder** @ [Roofus](https://roofus-web-tau.vercel.app/) — a verified accommodation platform (pre-launch)  
-> **Security Analyst in Training** — web security fundamentals
+> **Security-First Engineer** — row-level security, access control and audit logging by design
 
 I take products from **blank schema → deployed application.** Building and running real software has taught me more than any tutorial: access control, background jobs, deployment, and the discipline that separates a demo from something people can depend on.
 
